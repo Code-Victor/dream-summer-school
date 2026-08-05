@@ -31,3 +31,4 @@
 - 🐢 **Shelly the turtle** — our wise and steady companion
 
 ![Shelly the turtle](images/shelly.jpg)
+- 🍁 **Maple** — our new pet
