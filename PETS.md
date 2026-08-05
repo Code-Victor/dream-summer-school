@@ -6,3 +6,4 @@
 - 🦁 **Simba the lion** — our tiny, mighty mascot
 
 ![Simba the lion](images/simba.png)
+- 🍁 **Maple** — our new pet
